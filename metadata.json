@@ -1,0 +1,7 @@
+{
+  "name": "Asisten Konten Yayan",
+  "description": "Aplikasi AI untuk membantu guru membuat ide konten edukasi, naskah video 30 detik, caption media sosial, dan hashtag relevan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
